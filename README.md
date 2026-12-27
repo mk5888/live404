@@ -120,7 +120,7 @@
 | 工作 | 排程（伺服器時區 America/New_York） | 說明 |
 | --- | --- | --- |
 | 新聞抓取 | `17 7,19 * * *` | `/opt/aidledger/news.py` → `news.json` |
-| GitHub 鏡像同步 | 每 2 小時 | `/opt/sync-github.sh`：來源站有變更才 commit & push 到 `main` |
+| GitHub 鏡像同步 | 每 2 小時 | 自動同步任務從公開主站抓取最新靜態檔（剝除 Cloudflare beacon、改相對路徑），有變更才 commit & push 到 `main` |
 
 - 資料的唯一來源是洛杉磯 VPS 上的原始站點；本倉庫是其**鏡像快照**，請勿直接在本倉庫提交自動生成檔案，變更會在下次同步時被覆蓋。
 - 同步腳本只提交公開靜態檔案（不包含備份與後端腳本），並把 HTML 內以 `/` 開頭的資源路徑改寫為相對路徑，以相容 GitHub Pages 的子路徑網址。
