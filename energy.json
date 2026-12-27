@@ -1,0 +1,158 @@
+{
+  "title": "隱形輸血｜高價能源長約",
+  "note": "獨立口徑：收錄高於市場價或附帶巨額預付款的長期能源採購合約，不計入本館 US$525 億「無償＋免債」總額。",
+  "updated": "2026-12-24",
+  "items": [
+    {
+      "id": "turkmenistan-2007",
+      "year": 2007,
+      "period": "2007–2037（2007 年簽約，2009 年 12 月通氣）",
+      "country": "土庫曼",
+      "commodity": "天然氣",
+      "title": "中國—土庫曼 30 年天然氣長約：每年 300 億立方米",
+      "scale": "30 年 × 300 億立方米／年（合約總量 9,000 億立方米）；2007 年 7 月 CNPC 與土庫曼天然氣公司簽署，經中亞—中國天然氣管道輸氣",
+      "contrast": "在中國主要管道氣來源中，土庫曼氣長年處於高價端。2021 年 1 月中國海關價土庫曼 $187／千立方米，較俄羅斯 $118.5 高約 58%；2022 年中國海關數據土庫曼 1.84 元／立方米，較俄羅斯 1.66 元高約 11%；Carnegie 2026 年測算土庫曼氣每千立方米較俄氣高 $40–60。土庫曼並主要以天然氣收入償還中國貸款（Eurasianet 2016）。註：2016 年土庫曼氣價曾為每千立方米 $185，是當年最便宜來源。",
+      "summary": "2006 年 4 月雙方簽署天然氣合作總協議，2007 年 7 月 17 日 CNPC 與土庫曼油氣資源管理利用署、土庫曼天然氣公司簽署 30 年購銷協議：每年 300 億立方米、為期 30 年，經中亞—中國天然氣管道（2009 年 12 月投產）輸往中國。土庫曼長年是中國最大管道氣供應國（2021 年 1 月約占中國管道氣進口的 60%），2022–23 年俄羅斯「西伯利亞力量」放量後占比下降。",
+      "sources": [
+        {"name": "MEES 2007-07-23：Turkmenistan And China Reconfirm 30 BCM/Y Gas Deal", "url": "https://archives.mees.com/issues/228/articles/8917"},
+        {"name": "BBC 中文 2007-07-17：中國與土庫曼達成天然氣合作協議", "url": "http://news.bbc.co.uk/chinese/simp/hi/newsid_6900000/newsid_6903600/6903624.stm"},
+        {"name": "Upstream 2007-07-19：CNPC in Turkmen gas deals", "url": "https://www.upstreamonline.com/weekly/cnpc-in-turkmen-gas-deals/1-1-927461"},
+        {"name": "Business Turkmenistan 2021-03-23（引中國海關）：China Imports Nearly 2.8 bcm of Turkmen Gas in January", "url": "https://business.com.tm/post/6826/china-imports-nearly-28-bcm-of-turkmen-gas-in-january"},
+        {"name": "Caspian Barrel 2021-09-24：In July, Turkmenistan exported gas to China at $238 per thousand cubic meters", "url": "https://caspianbarrel.org/en/2021/09/in-july-turkmenistan-exported-gas-to-china-at-238-per-thousand-cubic-meters/"},
+        {"name": "Eurasianet 2016-10-31：China Figures Reveal Cheapness of Turkmenistan Gas", "url": "https://eurasianet.org/china-figures-reveal-cheapness-turkmenistan-gas"},
+        {"name": "Carnegie Politika 2026-10-23：Price Analysis Shows China Holds Upper Hand in Russia Gas Supply Talks", "url": "https://carnegieendowment.org/russia-eurasia/politika/2026/10/russia-china-gas-prices"},
+        {"name": "重慶石油天然氣交易中心 2023-12-28：2023年國內天然氣進口量增價跌", "url": "https://www.chinacqpgx.com/nbnews/shownews?id=11084"}
+      ]
+    },
+    {
+      "id": "venezuela-2007",
+      "year": 2007,
+      "period": "2007–2015（聯合基金四期；2016、2020 兩次重組）",
+      "country": "委內瑞拉",
+      "commodity": "石油",
+      "title": "委內瑞拉「石油換貸款」：中委聯合基金累計承諾逾 600 億美元",
+      "scale": "中委聯合基金 2007–2015 年四期累計承諾逾 $600 億（撥付逾 $600 億）；PdVSA 另於 2009–2018 年直接向國開行借款逾 $190 億；AidData 記錄 2000–2023 年中國對委貸款承諾 $1,055.9 億，其中約 $950 億以石油償還",
+      "contrast": "巨額預付款、以油償債：貸款由國開行提供，委方以對華原油銷售收入經在中國開立的託管帳戶償還，國開行可直接扣劃。2014 年油價暴跌後委方須以更多桶數償債（委內瑞拉重油長期折價）；2016、2020 年兩次重組（暫停償付本金）；2019–2020 年 CHINAOIL 停止購油，委方違約；估算仍有 $100–120 億未償（RAND 2026：$100–150 億；USCC 2026：至少 $100 億）。",
+      "summary": "2007 年由胡錦濤與查韋斯簽署中委聯合基金，累計承諾由 2007 年 $60 億增至 2015 年 $600 億，占委內瑞拉對華公共債務 58.7%；2010 年第四期「大額長期融資協議」（LVLTFRA）$200 億、10 年期。2016 年油價跌至 $30／桶時首次重組，2020 年第二次重組。2017 年 Reuters 取得 PDVSA 內部文件指其已拖欠對華、對俄供油數月。",
+      "sources": [
+        {"name": "AidData 2026-01-23：How China's oil-backed lending in Venezuela fell into distress", "url": "https://www.aiddata.org/blog/how-chinas-oil-backed-lending-in-venezuela-fell-into-distress"},
+        {"name": "Reuters／CNBC 2017-02-10：Venezuela falls behind on oil-for-loan deals with China, Russia", "url": "https://www.cnbc.com/2017/02/10/venezuela-falls-behind-on-oil-for-loan-deals-with-china-russia.html"},
+        {"name": "USCC 2026-01：China-Venezuela Fact Sheet", "url": "https://www.uscc.gov/sites/default/files/2026-01/China_Venezuela_Fact_Sheet_A_Short_Primer_0.pdf"},
+        {"name": "Dialogue Earth 2017-04-12：Latin American petro-states struggle with China debts", "url": "https://dialogue.earth/en/business/8838-latin-american-petro-states-struggle-with-china-debts-need-new-solutions/"},
+        {"name": "RAND 2026-01-29：China Could Play Spoiler in Venezuela's Debt Restructuring", "url": "https://www.rand.org/pubs/commentary/2026/01/china-could-play-spoiler-in-venezuelas-debt-restructuring.html"},
+        {"name": "Inter-American Dialogue 2016-09-26：How Critical Is China's Lifeline to Venezuela?", "url": "https://thedialogue.org/analysis/how-critical-is-chinas-lifeline-to-venezuela"},
+        {"name": "Carnegie 2018-08：China, Venezuela, and the Illusion of Debt-Trap Diplomacy", "url": "https://carnegieendowment.org/posts/2018/10/china-venezuela-and-the-illusion-of-debt-trap-diplomacy"}
+      ]
+    },
+    {
+      "id": "russia-2009",
+      "year": 2009,
+      "period": "2009–2030（2011 年起供油，20 年）",
+      "country": "俄羅斯",
+      "commodity": "石油",
+      "title": "中俄「貸款換石油」：$250 億貸款換 20 年 3 億噸原油",
+      "scale": "$250 億美元貸款（國開行貸 Rosneft $150 億＋Transneft $100 億），年息約 6%；20 年供應 3 億噸（每年 1,500 萬噸、約 30 萬桶／日），2011–2030 年",
+      "contrast": "巨額預付款：2008–09 年金融危機、油價崩跌時，中國以 $250 億 20 年期長期貸款一次過「預付」換取 20 年固定供應；俄油企當時現金吃緊，Transneft 需資金建東西伯利亞—太平洋（ESPO）管道支線。中方媒體引專家指 3 億噸原油按當時長約價約值 $1,600 億。談判曾因油價與利率分歧拖延數月。",
+      "summary": "2009 年 2 月 17 日在北京由溫家寶與俄副總理謝欽見證簽署；國開行貸 Rosneft $150 億、Transneft $100 億；俄方每年經 ESPO 管道支線（斯科沃羅季諾—中俄邊界）及中國境內 960 公里管道向大慶輸油 1,500 萬噸，為期 20 年（2011–2030）。油價由雙方定期協商、按公式定價。",
+      "sources": [
+        {"name": "BBC 2009-02-17：Russian and China sign $25bn deal", "url": "http://news.bbc.co.uk/1/hi/business/7895350.stm"},
+        {"name": "Reuters／KyivPost 2009-02-17：Russia, China sign $25 bln oil loan deal", "url": "https://archive.kyivpost.com/article/content/world/source-russia-china-sign-25-bln-oil-loan-deal-35627.html"},
+        {"name": "china.org.cn 2009-02-19：China-Russia loan-for-oil negotiations stall on price", "url": "http://www.china.org.cn/business/news/2009-02/19/content_17304691.htm"},
+        {"name": "NBR 2018-12：The Emerging Russia-Asia Energy Nexus（Downs 等）", "url": "https://www.nbr.org/wp-content/uploads/pdfs/publications/special_report_74_emerging_russia-asia_energy_nexus_dec2018.pdf"}
+      ]
+    },
+    {
+      "id": "brazil-2009",
+      "year": 2009,
+      "period": "2009–2019（2018 年 1 月提前清償）",
+      "country": "巴西",
+      "commodity": "石油",
+      "title": "中國—巴西「石油換貸款」：$100 億貸款換 10 年原油供應",
+      "scale": "$100 億美元、10 年期貸款（國開行→Petrobras）；Petrobras 與 Sinopec 旗下 UNIPEC Asia 簽 10 年供油協議：首年 15 萬桶／日，其後 9 年每年 20 萬桶／日（按 365 日計合計約 7.1 億桶）",
+      "contrast": "巨額預付款：貸款利率 LIBOR＋2.8%（全包約 3.36%），以 10 年原油供應合約的應收款作擔保，油款存入國開行託管帳戶；Petrobras 實際動撥 $70 億，2018 年 1 月提前清償剩餘 $28 億並結束對華供油承諾。",
+      "summary": "2009 年 5 月 19 日巴西總統盧拉訪華期間宣布，11 月 3 日正式簽署；貸款用於 Santos 盆地鹽下層石油勘探及向中國採購設備服務；油價按市價計（Petrobras 與 AidData 均稱市價）。",
+      "sources": [
+        {"name": "AidData Project 38420：China Development Bank provides $10 billion loan for oil exploration in the Santos Basin", "url": "https://china.aiddata.org/projects/38420"},
+        {"name": "china.org.cn 2009-05-20：Petrobras to borrow US$10b from CDB, raise oil exports to China", "url": "http://www.china.org.cn/business/2009-05/20/content_17803160.htm"},
+        {"name": "BBC Brasil 2009-05-19：Banco chinês financiará US$ 10 bi para Petrobrás", "url": "https://www.bbc.com/portuguese/noticias/2009/05/090519_china_lula_dg"}
+      ]
+    },
+    {
+      "id": "kazakhstan-2009",
+      "year": 2009,
+      "period": "2009 年 4 月簽署（貸款與股權交易）",
+      "country": "哈薩克",
+      "commodity": "石油",
+      "title": "中哈能源貸款：$100 億換油氣股權與中哈原油管道供應",
+      "scale": "哈中備忘錄列 $100 億貸款（CNPC 貸 KazMunayGas 等 $50 億＋中國進出口銀行 $50 億），另列進出口銀行對哈薩克開發銀行 $50 億長期貸款（Samruk-Kazyna 擔保）；CNPC 與 KazMunayGas 合購 MangistauMunaiGas 50% 股權（當時產量 11.3 萬桶／日、控制 Pavlodar 煉廠 58%）",
+      "contrast": "巨額預付款：2009 年 4 月金融危機期間哈方流動性緊張，中國以 $100 億貸款換取油氣資產與管道供應；兩國備忘錄明定 CNPC 與 KazMunayGas 應確保經中哈原油管道供油並達設計運力（油價由兩國企業另行確定）。",
+      "summary": "2009 年 4 月 16–17 日哈薩克總統納扎爾巴耶夫訪華期間簽署，共 11 項協議，包括 $100 億貸款與 CNPC 入股 MangistauMunaiGas。中哈原油管道（阿塔蘇—阿拉山口）已於 2005 年通油。",
+      "sources": [
+        {"name": "哈薩克政府 2009-04-14 第 520 號決議：哈中能源與貸款合作備忘錄（英文譯本）", "url": "https://zakonpravo.kz/en/on-the-signing-of-the-memorandum-between-the-government-of-the-republic-of-kazakhstan-and-the-government-of-the-people-s-republic-of-china-on-comprehensive-cooperation-in-the-field-of-energy-and-lending"},
+        {"name": "Eurasianet 2009-04-17：Kazakhstan Unable to Refuse $10 Billion from China, Say Analysts", "url": "https://eurasianet.org/kazakhstan-unable-to-refuse-10-billion-from-china-say-analysts"},
+        {"name": "Newsline.kz 2009-04-17：China, Kazakhstan ink $10 Billion Loan for Oil", "url": "https://newsline.kz/article/587396/"},
+        {"name": "RANE Worldview 2009-04-17：Kazakhstan: A Chinese Energy Loan", "url": "https://worldview.ranenetwork.com/content/article/kazakhstan-chinese-energy-loan"}
+      ]
+    },
+    {
+      "id": "russia-2013",
+      "year": 2013,
+      "period": "2013–2038（25 年＋5 年選擇權）",
+      "country": "俄羅斯",
+      "commodity": "石油",
+      "title": "中石油—俄油 25 年石油大單：$2,700 億、預付 $600–700 億",
+      "scale": "25 年 3.6 億噸（360 Mt；由每年 1,500 萬噸增至 3,000 萬噸），合約估值 $2,700 億；預付款 $600–700 億（約佔合約值 30%，分 5 期發放）",
+      "contrast": "巨額預付款：Rosneft 2013 年為以 $550 億收購 TNK-BP 背負 $310 億銀行貸款，2014 年有 $159 億、2016 年有 $162 億債務到期（BBC 引 S&P）；CNPC 以 $600–700 億預付款換取 25 年額外供應，利率 LIBOR＋229 個基點（AidData 估全包約 2.4–2.7%）。AidData 確認 2013–2015 年已撥 3 期約 $330 億，第 4、5 期是否撥付不明。",
+      "summary": "2013 年 6 月 21 日聖彼得堡國際經濟論壇期間簽署，普京稱「史無前例」；供應經 ESPO 管道支線，支線運力由 30 萬桶／日擴至 2015 年 40 萬桶／日、2018 年 60 萬桶／日；2014 年 1 月 15 日收到 CNPC 首期預付款；2013 年 12 月俄聯邦法律第 352-FZ 號批准政府間協議。",
+      "sources": [
+        {"name": "BBC 2013-06-21：Rosneft in $270bn China oil supply deal", "url": "https://www.bbc.com/news/business-23000827"},
+        {"name": "AidData Project 85211：CNPC disburses $33 billion loan — via oil prepayment facility — to Rosneft", "url": "https://china.aiddata.org/projects/85211/"},
+        {"name": "NBR 2018-12：The Emerging Russia-Asia Energy Nexus", "url": "https://www.nbr.org/wp-content/uploads/pdfs/publications/special_report_74_emerging_russia-asia_energy_nexus_dec2018.pdf"},
+        {"name": "Kommersant 2013-06-24：「Роснефть」 получит от Китая $270 млрд", "url": "https://www.kommersant.ru/doc/2218677"},
+        {"name": "AFP／IndustryWeek 2013-06-24：Russia, China Sign 'Unprecedented' $270 Billion Oil Deal", "url": "https://www.industryweek.com/the-economy/article/21960574/russia-china-sign-unprecedented-270-billion-oil-deal"},
+        {"name": "Leiden University 2018：Russia's Energy Foray into Asia", "url": "https://scholarlypublications.universiteitleiden.nl/handle/1887/69403"}
+      ]
+    },
+    {
+      "id": "myanmar-2013",
+      "year": 2013,
+      "period": "2013 年起 30 年",
+      "country": "緬甸",
+      "commodity": "天然氣",
+      "title": "中緬天然氣管道 30 年長約：中國單價最高的管道氣",
+      "scale": "30 年合約（2013 年起）；管道設計運能 120 億立方米／年，實際年進口約 40 億立方米（2021 年 42.4 億）",
+      "contrast": "2021 年 1 月中國海關價緬甸 $352／千立方米，為各管道氣來源最高，接近俄氣 $118.5 的 3 倍；2021 年 4 月 $347、7 月 $362；2021 年人民幣計價 2.22 元／立方米（土庫曼 1.31、俄羅斯 0.90），2022 年 2.20 元（俄 1.66），2023 年估 2.57 元，持續為管道氣最高。",
+      "summary": "中緬油氣管道天然氣線 2013 年投產，由 CNPC 與緬甸油氣公司（MOGE）合作；合約期 30 年，年供應量約 40 億立方米（管道運能 120 億立方米／年，實際進口未超過 50 億）。2021 年 1 月緬甸供氣約 3.5 億立方米，為中國第 3 大管道氣來源。",
+      "sources": [
+        {"name": "Business Turkmenistan 2021-03-23（引中國海關）：China Imports Nearly 2.8 bcm of Turkmen Gas in January", "url": "https://business.com.tm/post/6826/china-imports-nearly-28-bcm-of-turkmen-gas-in-january"},
+        {"name": "Caspian Barrel 2021-09-24：In July, Turkmenistan exported gas to China at $238 per thousand cubic meters", "url": "https://caspianbarrel.org/en/2021/09/in-july-turkmenistan-exported-gas-to-china-at-238-per-thousand-cubic-meters/"},
+        {"name": "Kabar 2021-06-22：Turkmenistan still provides most of China's pipeline gas imports", "url": "https://en.archive.kabar.kg/news/turkmenistan-still-provides-most-of-chinas-pipeline-gas-imports/"},
+        {"name": "Agora Energiewende 2022-11：Overview of China's Energy Transition 2022（天然氣章節，表 1 長期管道氣合約）", "url": "https://www.agora-energiewende.org/fileadmin/Projekte/2022/Publications_other/A-EW_271_China-Illustrative-Guide_Natural-Gas_WEB.pdf"},
+        {"name": "重慶石油天然氣交易中心 2023-12-28：2023年國內天然氣進口量增價跌", "url": "https://www.chinacqpgx.com/nbnews/shownews?id=11084"}
+      ]
+    },
+    {
+      "id": "russia-2014",
+      "year": 2014,
+      "period": "2014–2044（2019 年 12 月通氣，30 年）",
+      "country": "俄羅斯",
+      "commodity": "天然氣",
+      "title": "中俄「西伯利亞力量」30 年天然氣長約：$4,000 億、油價掛鉤",
+      "scale": "30 年 × 380 億立方米／年（合計約 1.14 萬億立方米）；合約估值 $4,000 億；簽約價約 $350／千立方米（估算區間 $350–390）；中方預付 $250 億",
+      "contrast": "簽約價約 $350／千立方米（約 $9.9/MMBtu）：中國談判一直要求不高於中亞管道氣價，最終價與當時俄氣供歐洲價相若（The Conversation、Brookings）；因中國國內氣價受管制，CNPC 子公司 PetroChina 2013 年管道氣進口已虧損 $45 億、LNG 進口再虧 $33 億（Brookings）。2020 年 1–2 月中國海關價 $203／千立方米，較同期 Gazprom 對歐洲 $168（1 月）／$145（2 月）高約 30%，是白俄羅斯價的兩倍以上（RFA／Interfax）；2023 年上半年俄氣對華均價同比再升逾 40%（Energy Intelligence）。合約與油品價格掛鉤、9 個月滯後，Sberbank 2015 指合約未設油價下限保護。註：Carnegie 2026 以 2004–2026 長期口徑測算，俄氣對華均價仍較供西歐低最多 30%（2011–19 較匈牙利低 18%、2021–23 低 77%）。",
+      "summary": "2014 年 5 月 21 日普京訪華期間在上海簽署；Gazprom 與 CNPC，每年 380 億立方米、為期 30 年，2019 年 12 月通氣；普京稱項目投資 $550 億，中方預付 $250 億（The Conversation 指中方可能出資 $200–250 億）。價格屬商業秘密，俄能源部長諾瓦克稱約 $350／千立方米，分析估算 $350–390。",
+      "sources": [
+        {"name": "Brookings 2014-05-28：A Grand Bargain（Erica Downs）", "url": "https://www.brookings.edu/articles/a-grand-bargain/"},
+        {"name": "RFE/RL 2014-05-23：Russia Says Gas Price For China Will Be About $350", "url": "https://www.rferl.org/a/russia-says-gas-price-for-china-will-be-about-350/25395658.html"},
+        {"name": "BBC 俄語 2014-05-21：Россия и Китай подписали контракт на поставку газа", "url": "https://www.bbc.com/russian/international/2014/05/140521_russia_china_gas_contract"},
+        {"name": "The Conversation 2014-05-22：Gazprom's well-matched marriage with China", "url": "https://theconversation.com/gazproms-well-matched-marriage-with-china-has-been-a-long-time-in-the-making-27051"},
+        {"name": "USCC 2014-06：The China-Russia Gas Deal: Background and Implications", "url": "https://www.uscc.gov/sites/default/files/Research/China%20Russia%20gas%20deal_Staffbackgrounder.pdf"},
+        {"name": "RFA 2020-05-01：China Pays High Price for Russian Gas", "url": "https://www.rfa.org/english/commentaries/energy_watch/russian-gas-05012020114326.html"},
+        {"name": "Energy Intelligence 2023-07-26：China Pays Significantly More for Gazprom's Gas", "url": "https://www.energyintel.com/00000189-8e7d-d6b3-af89-defdaef40000"},
+        {"name": "TASS 2023-07-20：China imported Russian gas worth $3.4 bln in 1H 2023", "url": "https://tass.com/economy/1649617"},
+        {"name": "Carnegie Politika 2026-10-23：Price Analysis Shows China Holds Upper Hand in Russia Gas Supply Talks", "url": "https://carnegieendowment.org/russia-eurasia/politika/2026/10/russia-china-gas-prices"},
+        {"name": "Sberbank／1prime 2015-08-11：Газпром признал отсутствие защиты от падения цен нефти", "url": "https://1prime.ru/20150811/817083316.html"}
+      ]
+    }
+  ]
+}
